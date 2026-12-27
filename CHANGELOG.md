@@ -1,7 +1,7 @@
 # ![ThunderAI-Privacy icon](images/icon-32px.png "ThunderAI-Privacy") ThunderAI-Privacy Release Notes
 
 
-<h2>Version 1.1.1 - 27/12/2026</h2>
+<h2>Version 1.0.2 - 27/12/2026</h2>
 <ul>
   <li>Added French, German and Italian translations.</li>
   <li>Slovak (sk) translation added, thanks to <a href="https://github.com/yachtshop-sk">YACHTSHOP.SK</a>.</li>
