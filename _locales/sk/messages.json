@@ -1,0 +1,206 @@
+{
+    "privacy_text_unsupported": {
+        "message": "Tento text nemožno bezpečne filtrovať. Upravte vstup alebo spustite nový príkaz; reštart Thunderbirdu túto chybu súvisiacu s konkrétnym textom neodstráni."
+    },
+    "privacy_unrestored_placeholder": {
+        "message": "AI zmenila zástupnú premennú ochrany súkromia. Odpoveď bola zablokovaná, aby sa nevložil neúplný alebo nesprávne obnovený výsledok. Vytvorte odpoveď znova alebo spustite nový príkaz."
+    },
+    "privacy_invalid_json": {
+        "message": "Spracovanie na ochranu súkromia zablokovalo neplatný JSON v konfigurácii poskytovateľa. Pred opakovaním opravte JSON dodatočných údajov tela požiadavky, možností alebo schémy."
+    },
+    "privacy_identifier_key_invalid": {
+        "message": "Lokálny identifikačný kľúč ochrany súkromia je neplatný. Spracovanie na ochranu súkromia bolo zablokované; pred opakovaním obnovte lokálne úložisko sprievodného doplnku."
+    },
+    "privacy_title": {
+        "message": "Lokálny filter na ochranu súkromia"
+    },
+    "privacy_intro": {
+        "message": "Maskuje osobné údaje lokálne pred odoslaním požiadaviek AI a obnovuje ich v odpovedi. Rozpoznávanie údajov nemusí byť úplné."
+    },
+    "privacy_model_label": {
+        "message": "Lokálny model"
+    },
+    "privacy_processing_label": {
+        "message": "Spracovanie"
+    },
+    "privacy_coverage_label": {
+        "message": "Rozsah a obmedzenia"
+    },
+    "privacy_diagnostics_label": {
+        "message": "Diagnostika"
+    },
+    "privacy_sensitive_note": {
+        "message": "Obsahuje pôvodné citlivé údaje"
+    },
+    "privacy_enabled": {
+        "message": "Filtrovanie na ochranu súkromia je zapnuté. Zmeny platia pre nové čety a príkazy."
+    },
+    "privacy_description": {
+        "message": "Lokálne maskuje rozpoznané osobné údaje v príkazoch ThunderAI, doplňujúcich požiadavkách a automatických funkciách vrátane pokynov poskytovateľa. Dlhé vstupy sa spracúvajú v prekrývajúcich sa častiach s najviac 2048 tokenmi modelu a potom sa odošle jedna úplná maskovaná požiadavka. Niektoré údaje sa nemusia rozpoznať, a to aj na hraniciach jednotlivých častí. Obmedzenia kontextu poskytovateľa stále platia. Funguje iba s pripojeniami cez API: keď je funkcia zapnutá, ThunderAI zablokuje príkaz odosielaný cez webové rozhranie ChatGPT, namiesto toho, aby ho odoslal bez spracovania."
+    },
+    "privacy_enable": {
+        "message": "Používať ThunderAI Privacy pre všetky funkcie ThunderAI"
+    },
+    "privacy_cancelled": {
+        "message": "Filtrovanie na ochranu súkromia bolo zrušené. Pri tejto operácii sa nič neodoslalo."
+    },
+    "privacy_size_label": {
+        "message": "Veľkosť sťahovania"
+    },
+    "privacy_size_unknown": {
+        "message": "Skontrolovaním stavu získate metadáta modelu"
+    },
+    "privacy_download": {
+        "message": "Stiahnuť model"
+    },
+    "privacy_refresh": {
+        "message": "Skontrolovať stav"
+    },
+    "privacy_delete": {
+        "message": "Odstrániť model"
+    },
+    "privacy_delete_confirm": {
+        "message": "Odstrániť tento model na ochranu súkromia a uvoľniť jeho miesto na disku? Pred opätovným zapnutím ochrany ho budete musieť znova stiahnuť."
+    },
+    "privacy_deleted": {
+        "message": "Model bol odstránený. Pred použitím filtrovania na ochranu súkromia ho znova stiahnite."
+    },
+    "privacy_download_required": {
+        "message": "Pred použitím stiahnite úplný model na ochranu súkromia v nastaveniach ThunderAI Privacy. WebGPU a WASM používajú rovnaké súbory modelu fp16."
+    },
+    "privacy_downloaded": {
+        "message": "Model bol stiahnutý. Teraz môžete zapnúť ochranu v kroku 2."
+    },
+    "privacy_backend_webgpu": {
+        "message": "WebGPU · váhy fp16"
+    },
+    "privacy_backend_wasm": {
+        "message": "WASM · váhy fp16, výpočty fp32 (náhradné spracovanie pomocou CPU)"
+    },
+    "privacy_permission_required": {
+        "message": "Vyžaduje sa oprávnenie na prístup k sťahovaniu modelov zo služby Hugging Face."
+    },
+    "privacy_platform_unsupported": {
+        "message": "Tento model vyžaduje podporovanú 64-bitovú verziu Thunderbirdu (x86-64 alebo ARM64). 32-bitové verzie nie sú podporované. Žiadny model nebol načítaný."
+    },
+    "privacy_main_unavailable": {
+        "message": "ThunderAI nie je dostupný.\nAk chcete používať ThunderAI Privacy, nainštalujte alebo povoľte kompatibilný ThunderAI s podporou rozhrania API na spracovanie v1."
+    },
+    "privacy_main_missing": {
+        "message": "ThunderAI nie je nainštalovaný alebo je vypnutý.\nAk chcete používať ThunderAI Privacy, nainštalujte alebo povoľte ThunderAI vo verzii $VERSION$ alebo novšej.",
+        "placeholders": {
+            "version": {
+                "content": "$1",
+                "example": "5.2.0"
+            }
+        }
+    },
+    "privacy_main_outdated": {
+        "message": "Nainštalovaná verzia ThunderAI je príliš stará: vyžaduje sa verzia $VERSION$ alebo novšia.\nAktualizujte ThunderAI, ak chcete používať ThunderAI Privacy.",
+        "placeholders": {
+            "version": {
+                "content": "$1",
+                "example": "5.2.0"
+            }
+        }
+    },
+    "privacy_self_outdated": {
+        "message": "Nainštalovaný ThunderAI vyžaduje novšiu verziu ThunderAI Privacy.\nAktualizujte ThunderAI Privacy, aby ste ho mohli používať s touto verziou ThunderAI."
+    },
+    "privacy_switch_mirror": {
+        "message": "Ide o rovnaký prepínač ako „Používať ThunderAI Privacy“ v rozšírených nastaveniach ThunderAI: zmena jedného zmení aj druhý."
+    },
+    "privacy_step_model": {
+        "message": "Stiahnuť lokálny model"
+    },
+    "privacy_step_enable": {
+        "message": "Zapnúť ochranu"
+    },
+    "privacy_enable_needs_model": {
+        "message": "Najskôr stiahnite lokálny model (krok 1)."
+    },
+    "privacy_delete_disable_first": {
+        "message": "Pred odstránením modelu vypnite ochranu."
+    },
+    "privacy_delete_downloading": {
+        "message": "Pred odstránením modelu počkajte na dokončenie sťahovania."
+    },
+    "privacy_download_failed": {
+        "message": "Sťahovanie modelu zlyhalo. Skontrolujte pripojenie a skúste znova."
+    },
+    "privacy_downloading": {
+        "message": "Sťahuje sa model…"
+    },
+    "prefs_footer_translate": {
+        "message": "Preložiť doplnok"
+    },
+    "prefs_footer_donate": {
+        "message": "Prispieť vývojárovi"
+    },
+    "privacy_locked": {
+        "message": "Tento prepínač spravuje vaša organizácia prostredníctvom pravidiel ThunderAI."
+    },
+    "privacy_session_expired": {
+        "message": "Relácia ochrany súkromia vypršala alebo sa sprievodný doplnok reštartoval. Spustite nový čet alebo príkaz ThunderAI."
+    },
+    "privacy_invalid_request": {
+        "message": "ThunderAI odoslal neplatnú požiadavku na spracovanie. Aktualizujte oba doplnky naraz."
+    },
+    "privacy_memory_error": {
+        "message": "Lokálny model na ochranu súkromia vyčerpal pamäť. Zatvorte ostatné aplikácie, reštartujte Thunderbird a skúste použiť menší vstup."
+    },
+    "privacy_inference_error": {
+        "message": "Lokálne spracovanie na ochranu súkromia zlyhalo. Pri tejto operácii sa nič neodoslalo. Skúste znova po reštartovaní Thunderbirdu; skontrolujte stiahnutie modelu a zapnite diagnostiku na získanie podrobností."
+    },
+    "privacy_extra_body_key_unsupported": {
+        "message": "Filtrovanie na ochranu súkromia zablokovalo rozpoznaný osobný údaj v kľúči API alebo schémy. Odstráňte daný kľúč alebo presuňte hodnotu do podporovaného textového poľa či poľa metadát."
+    },
+    "privacy_extra_body_key_collision": {
+        "message": "Filtrovaním na ochranu súkromia by vznikli duplicitné kľúče dodatočných údajov tela požiadavky. Pred opakovaním zmeňte túto konfiguráciu."
+    },
+    "privacy_log": {
+        "message": "Dočasne zaznamenávať požiadavky, mapovanie zástupných premenných a odpovede"
+    },
+    "privacy_log_warning": {
+        "message": "Zaznamenáva pripravený obsah spracovania, mapovanie zástupných premenných vrátane pôvodných citlivých údajov, priebeh alebo chyby lokálneho spracovania a odpovede pred obnovením údajov – nie skutočné požiadavky HTTP poskytovateľovi. Záznamy obsahujú citlivé údaje. Používajte fiktívne správy a pred zdieľaním skontrolujte záznamy. Zmeny platia pre nové čety."
+    },
+    "extensionDescription": {
+        "message": "ThunderAI Privacy je doplnok pre Thunderbird, ktorý pridáva funkcie ochrany súkromia do ThunderAI."
+    },
+    "prefs_OptionText_do_debug": {
+        "message": "Zapnúť režim ladenia"
+    },
+    "prefs_OptionText_do_debug_info": {
+        "message": "Aktivovať systém ladenia"
+    },
+    "prefsInfoTitle": {
+        "message": "Dôležité informácie"
+    },
+    "prefsInfoDesc_1": {
+        "message": "ThunderAI Privacy je sprievodný doplnok pre Thunderbird, ktorý pridáva funkcie ochrany súkromia do ThunderAI. Na používanie tohto doplnku musíte nainštalovať ThunderAI."
+    },
+    "prefsInfoDesc_2": {
+        "message": "Získajte ThunderAI zo stránky doplnkov Thunderbirdu!"
+    },
+    "prefsInfoDesc_3": {
+        "message": " "
+    },
+    "TranslateText": {
+        "message": "Chcete pomôcť s prekladom ThunderAI a ThunderAI Privacy?"
+    },
+    "TranslateLink": {
+        "message": "Zistite, ako na to!"
+    },
+    "prefsDonation_1": {
+        "message": "Páči sa vám tento doplnok?"
+    },
+    "prefsDonation_2": {
+        "message": "Zvážte finančný príspevok!"
+    },
+    "prefs_OptionText_release_notes": {
+        "message": "Poznámky k vydaniu"
+    },
+    "backToOptionsText": {
+        "message": "Nastavenia"
+    }
+}
